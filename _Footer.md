@@ -1,0 +1,1 @@
+https://github.com/bigdreamteam/smart/wiki/_new?wiki%5Bname%5D=_Footer#
